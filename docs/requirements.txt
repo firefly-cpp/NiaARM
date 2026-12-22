@@ -14,7 +14,7 @@ contourpy==1.3.3
     # via matplotlib
 cycler==0.12.1
     # via matplotlib
-docutils==0.21.2
+docutils==0.23.1
     # via
     #   pybtex-docutils
     #   sphinx
